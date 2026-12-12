@@ -52,12 +52,12 @@ A two-part blood-bank platform: **LifeLink AI** combines donor/request workflows
 **Highlights:** Role-based portals, blood-component compatibility and donor ranking, inventory workflows, demand forecasting, and fraud-risk flags designed for human review.  
 [Repository](https://github.com/SANJIVANEE2903/BloodBank) · [LifeLink AI documentation](https://github.com/SANJIVANEE2903/BloodBank/blob/main/lifelink-ai/README.md)
 
-### Knowledge Quest React · AI-assisted learning
-A development-stage learning app with a React/Vite frontend and FastAPI backend. It supports account flows, PDF upload, question generation through configurable providers, quiz sessions, and learning progression. The mock provider produces generic questions; document-grounded generation requires a configured AI provider.
+### Knowledge Quest · Gamified AI learning
+An actively developed Python and Streamlit learning app with SQLite-backed accounts and progress. It includes PDF-based question generation with Groq, practice and mock-test flows, daily challenges, XP and streak tracking, and a leaderboard shared by users of the same application database.
 
-**Built with:** React, Vite, FastAPI, Python, PyMuPDF  
-**Highlights:** Modular API routes, PDF text extraction, configurable AI generation, quiz and results flows.  
-[Repository](https://github.com/SANJIVANEE2903/Knowledge-Quest-React)
+**Built with:** Python, Streamlit, SQLite, PyMuPDF, Groq API  
+**Highlights:** Persistent learning analytics, PDF study quests, adaptive practice, and gamified progress. Not presented as a deployed service.  
+[Repository](https://github.com/SANJIVANEE2903/AI-Quest)
 
 ### Kharcha Split · Hostel and flat expense sharing
 A mobile-friendly expense-splitting web app with offline use and optional Firebase group sync. It uses integer paise for exact balance calculations and includes a focused Node test suite for calculation behavior.
