@@ -1,222 +1,94 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0D1117&text=SANJIVANEE%20TODAKAR&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%2F%2F%20AI%20%26%20DATA%20SCIENCE&descSize=14&descColor=35C99A&descAlignY=63" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0D1117&text=SANJIVANEE%20TODAKAR&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20DATA%20SCIENCE&descSize=14&descColor=35C99A&descAlignY=63" />
 
-<br/>
+<p><b>Building practical software with Python, Java, and modern full-stack technologies.</b></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=35C99A&center=true&vCenter=true&width=650&lines=I+build+software+that+solves+real+problems.;From+ideas+to+full-stack+applications.;Exploring+AI%2C+backend+systems+and+web+technologies." />
-
-<br/>
-
-<a href="https://github.com/SANJIVANEE2903">
-<img src="https://img.shields.io/badge/GitHub-SANJIVANEE2903-161B22?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/sanjivanee-todakar-362823293/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-161B22?style=flat-square&logo=linkedin&logoColor=0A66C2"/>
-</a>
+<a href="https://www.linkedin.com/in/sanjivanee-todakar-362823293/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/SANJIVANEE2903"><img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:sanjivanee244@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
-<br/>
+## About
 
-<table>
-<tr>
-<td width="58%" valign="top">
+I am a final-year B.Tech student specializing in Artificial Intelligence and Data Science, with hands-on experience building full-stack applications and AI-integrated products.
 
-### `01 / PROFILE`
+I am interested in software engineering roles where I can contribute to reliable systems, solve real user problems, and continue growing through production-focused engineering.
 
-I'm Sanjivanee, a final-year B.Tech student in Artificial Intelligence and Data Science.
+- **Core interests:** Full-stack development, backend systems, applied AI, and data-driven products
+- **Approach:** Understand the problem, build a maintainable solution, test assumptions, and improve iteratively
+- **Currently strengthening:** Java, Python, system design, databases, and generative AI integration
 
-I enjoy engineering full-stack applications, integrating AI into practical products, and exploring how software systems work behind the scenes.
+## Featured Projects
 
-My approach is simple: understand the problem, build a solution, and keep improving it.
+### Knowledge Quest
 
-</td>
-<td width="42%" valign="top">
+A full-stack, AI-assisted learning platform for placement preparation and technical practice.
 
-### `02 / CURRENT FOCUS`
+- **Features:** Dashboard, authentication, quiz workflows, AI question generation, and progress experiences
+- **AI integration:** Groq or LM Studio providers with a local demo fallback
+- **Stack:** React, Vite, FastAPI, Python, SQLite
+- **Links:** [Repository](https://github.com/SANJIVANEE2903/Knowledge-Quest-React) · [Live application](https://knowledge-quest-frontend.onrender.com/) · [API documentation](https://knowledge-quest-backend.onrender.com/docs)
 
-- Full-stack engineering
-- Java & Python development
-- Generative AI integration
-- Backend architecture
-- Database management
-- Problem solving
+### DeepDetect
 
-</td>
-</tr>
-</table>
+An AI-powered forensic project focused on identifying potentially manipulated images, audio, and video and presenting explainable results.
 
----
+- **Focus:** Computer vision, deep learning, and explainable AI
+- **Stack:** Python, FastAPI, Next.js, Supabase
+- **Status:** Research and development
 
-## `03 / SELECTED WORK`
+### Generative AI Chatbot
 
-Projects are where ideas become working software.
+A conversational AI project developed during a Generative AI internship, exploring retrieval-augmented generation and API-based application integration.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **Focus:** RAG concepts, conversational flows, and practical AI APIs
+- **Stack:** Python, Firebase, REST APIs
+- **Status:** Learning project
 
-### DEEPDETECT
+## Technology Stack
 
-**Truth Behind The Frame**
+| Area | Technologies |
+|:---|:---|
+| Languages | Java, Python, JavaScript, TypeScript |
+| Frontend | HTML, CSS, React, Next.js, Vite |
+| Backend | FastAPI, Node.js |
+| Databases | PostgreSQL, MySQL, SQLite, Firebase, Supabase |
+| AI and Tools | TensorFlow, Git, GitHub, Docker, Kubernetes, VS Code |
 
-An AI-powered forensic platform for detecting potentially manipulated images, audio and video, with explainable AI insights.
-
-`COMPUTER VISION` `DEEP LEARNING` `XAI`
-
-**Technology**
-
-Python · FastAPI · Next.js · Supabase
-
-</td>
-<td width="50%" valign="top">
-
-### KNOWLEDGE QUEST
-
-**AI-powered learning platform**
-
-A gamified placement preparation platform featuring AI-generated quizzes, technical practice, progress tracking and learning challenges.
-
-`FULL STACK` `GENERATIVE AI` `EDTECH`
-
-**Technology**
-
-React · FastAPI · Python · Groq · SQLite
-
-[View Repository →](https://github.com/SANJIVANEE2903/Knowledge-Quest-React)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### AI CHATBOT
-
-**Conversational AI / RAG**
-
-A chatbot project developed during my Generative AI internship, exploring retrieval-augmented generation and application integration.
-
-`GENERATIVE AI` `RAG` `API INTEGRATION`
-
-**Technology**
-
-Python · Firebase · APIs
-
-</td>
-<td width="50%" valign="top">
-
-### MORE EXPERIMENTS
-
-**Learning through building**
-
-Exploring software development, programming, AI/ML and new technologies through hands-on projects.
-
-[Explore all repositories →](https://github.com/SANJIVANEE2903?tab=repositories)
-
-</td>
-</tr>
-</table>
-
----
-
-## `04 / TECHNOLOGY STACK`
-
-<table>
-<tr>
-<td width="25%"><b>Languages</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark"/>
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite&theme=dark"/>
-</td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark"/>
-</td>
-</tr>
-<tr>
-<td><b>Databases</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,supabase,postgres&theme=dark"/>
-</td>
-</tr>
-<tr>
-<td><b>AI / Tools</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=tensorflow,git,github,docker,kubernetes,vscode&theme=dark"/>
-</td>
-</tr>
-</table>
-
----
-
-## `05 / EXPERIENCE & EDUCATION`
+## Experience and Education
 
 | Area | Details |
 |:---|:---|
-| Education | B.Tech — Artificial Intelligence & Data Science |
+| Education | B.Tech in Artificial Intelligence and Data Science |
 | Institution | DKTE Society's Textile and Engineering Institute |
 | Graduation | 2027 |
 | Internship | Generative AI Intern — Sunbeam Infotech |
 | Leadership | Data Manager — Data Science Student Association |
-| Learning | Wadhwani JobReady, Microsoft Learn, AI/ML |
+| Professional Development | Wadhwani JobReady, Microsoft Learn, AI/ML learning programs |
 
----
-
-## `06 / GITHUB ANALYTICS`
+## GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SANJIVANEE2903&show_icons=true&hide_border=true&bg_color=0D1117&title_color=35C99A&icon_color=35C99A&text_color=E6EDF3&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SANJIVANEE2903&layout=compact&hide_border=true&bg_color=0D1117&title_color=35C99A&text_color=E6EDF3"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SANJIVANEE2903&show_icons=true&hide_border=true&bg_color=0D1117&title_color=35C99A&icon_color=35C99A&text_color=E6EDF3&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SANJIVANEE2903&layout=compact&hide_border=true&bg_color=0D1117&title_color=35C99A&text_color=E6EDF3" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=SANJIVANEE2903&theme=transparent&hide_border=true&ring=35C99A&fire=35C99A&currStreakLabel=35C99A&sideLabels=E6EDF3&dates=8B949E"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=SANJIVANEE2903&theme=transparent&hide_border=true&ring=35C99A&fire=35C99A&currStreakLabel=35C99A&sideLabels=E6EDF3&dates=8B949E" />
 
 </div>
 
----
+## Open to Opportunities
 
-## `07 / CONTRIBUTION ACTIVITY`
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SANJIVANEE2903&bg_color=0D1117&color=E6EDF3&line=35C99A&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-## `08 / BEYOND THE CODE`
-
-- Curious about how intelligent systems are engineered.
-- Interested in meaningful open-source collaboration.
-- Enjoy building practical projects and learning new technologies.
-- Focused on growing as a software engineer.
-
----
+I am open to software engineering, AI/ML, and full-stack internships or entry-level roles. I am especially interested in teams that value thoughtful engineering, continuous learning, and meaningful collaboration.
 
 <div align="center">
 
-### LET'S BUILD SOMETHING MEANINGFUL.
+**Let's connect and build something useful.**
 
-<a href="https://www.linkedin.com/in/sanjivanee-todakar-362823293/">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-35C99A?style=for-the-badge&logo=linkedin&logoColor=0D1117"/>
-</a>
-
-<br/><br/>
-
-<sub>Designed with purpose. Built with curiosity. Improved with every commit.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0D1117&section=footer"/>
+[LinkedIn](https://www.linkedin.com/in/sanjivanee-todakar-362823293/) · [Email](mailto:sanjivanee244@gmail.com) · [Repositories](https://github.com/SANJIVANEE2903?tab=repositories)
 
 </div>
