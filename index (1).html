@@ -1,0 +1,366 @@
+<title>Sanjivanee Todakar</title>
+<meta name="claude:search" content="Anime-styled developer portfolio for a final-year AI and Data Science student. Night-forest scene with falling petals, project missions, a skills section styled as breathing forms, an education timeline and contact details. Similar to a Demon Slayer or ninja themed GitHub profile site.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Shippori+Mincho+B1:wght@600;800&display=swap">
+<style>
+/* Layout: one long night-forest scroll. Hero with petal canvas, then sections as "scrolls" separated by a katana slash. Single dark look by choice. */
+:root{
+  --ink:#0b0e13; --ink2:#121721; --ink3:#1a2130;
+  --moon:#f1eee4; --mist:#9aa4b5;
+  --ember:#ff6b3d; --wisteria:#b9a0ff; --pine:#2fbf8f;
+  --line:#2a3345;
+  --display:'Shippori Mincho B1','Hiragino Mincho ProN',Georgia,serif;
+  --body:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--moon);font:400 16px/1.65 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  background-image:
+   linear-gradient(45deg,rgba(255,255,255,.018) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.018) 75%),
+   linear-gradient(45deg,rgba(255,255,255,.018) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.018) 75%);
+  background-size:56px 56px;background-position:0 0,28px 28px}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+.label{font:600 12px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--ember)}
+
+/* NAV */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;gap:6px 22px;flex-wrap:wrap;align-items:center;
+  padding:12px 0;background:linear-gradient(var(--ink) 70%,transparent)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ink)}
+nav .brand{font:800 18px var(--display);margin-right:auto;text-decoration:none}
+nav .brand b{color:var(--ember)}
+nav a.l{font:500 13px var(--mono);color:var(--mist);text-decoration:none;letter-spacing:.06em}
+nav a.l:hover{color:var(--moon)}
+
+/* HERO */
+.hero{position:relative;padding:48px 0 72px;display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center}
+.hero canvas{position:absolute;inset:-60px -50vw 0;width:calc(100% + 100vw);height:calc(100% + 60px);pointer-events:none;z-index:0}
+.hero>*:not(canvas){position:relative;z-index:1;min-width:0}
+.kanji{font:800 clamp(90px,16vw,200px)/.9 var(--display);color:transparent;-webkit-text-stroke:1.5px var(--line);position:absolute;right:0;top:-20px;z-index:0;user-select:none;letter-spacing:-.04em}
+.hero h1{font-size:clamp(44px,8.5vw,96px);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{display:block;color:var(--ember)}
+.role{margin:18px 0 0;font:600 clamp(14px,2.2vw,18px) var(--mono);color:var(--wisteria);min-height:1.6em}
+.role::after{content:"▌";animation:blink 1s steps(2) infinite;color:var(--ember);margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.hero p.lede{max-width:52ch;color:#cdd3de;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;font:600 14px var(--mono);letter-spacing:.04em;text-decoration:none;border:1.5px solid var(--moon);
+  clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:transform .2s,background .2s,color .2s}
+.btn.p{background:var(--ember);border-color:var(--ember);color:#150a05}
+.btn:hover{transform:translateY(-2px)}
+.btn:not(.p):hover{background:var(--moon);color:var(--ink)}
+
+/* ID CARD */
+.card{background:var(--ink2);border:1.5px solid var(--line);padding:22px;position:relative;transform:rotate(1.5deg);transition:transform .4s;max-width:360px;justify-self:end;width:100%}
+.card:hover{transform:rotate(0)}
+.card::before{content:"";position:absolute;inset:6px;border:1px dashed var(--line);pointer-events:none}
+.card .top{display:flex;justify-content:space-between;align-items:center;font:600 11px var(--mono);letter-spacing:.16em;color:var(--mist)}
+.seal{width:54px;height:54px;border-radius:50%;background:var(--ember);display:grid;place-items:center;font:800 26px var(--display);color:#150a05;margin:18px 0 14px;box-shadow:0 0 0 5px var(--ink2),0 0 0 6.5px var(--ember)}
+.card h3{font-size:22px}
+.card dl{margin:14px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px}
+.card dt{color:var(--mist);font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding-top:2px}
+.card dd{margin:0}
+.rank{display:inline-block;margin-top:16px;padding:4px 10px;background:var(--pine);color:#04140e;font:700 11px var(--mono);letter-spacing:.14em}
+
+/* SLASH DIVIDER */
+.slash{height:26px;margin:0 -50vw;position:relative;overflow:hidden}
+.slash svg{width:100%;height:100%;display:block}
+.slash path{stroke:var(--ember);stroke-width:2;fill:none;stroke-dasharray:1400;stroke-dashoffset:1400}
+.slash.in path{animation:cut 1s ease-out forwards}
+@keyframes cut{to{stroke-dashoffset:0}}
+
+section{padding:72px 0 8px}
+.head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.head h2{font-size:clamp(30px,5vw,48px);font-weight:800}
+.head .jp{font:600 15px var(--display);color:var(--mist);letter-spacing:.3em}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
+.about>*{min-width:0}
+.about p{margin:0 0 16px;color:#d4d9e3;max-width:62ch}
+.facts{display:grid;gap:0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:120px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font:600 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ember);padding-top:3px}
+.facts dd{margin:0;color:#d4d9e3;font-size:15px}
+
+/* MISSIONS */
+.missions{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mission{background:var(--ink2);border:1.5px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:14px;position:relative;min-width:0;transition:border-color .25s,transform .25s}
+.mission:hover{border-color:var(--ember);transform:translateY(-4px)}
+.mission.big{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;background:
+  linear-gradient(135deg,rgba(255,107,61,.08),transparent 55%),var(--ink2)}
+.mission.big>*{min-width:0}
+.mrank{position:absolute;top:0;right:0;padding:6px 12px;font:700 11px var(--mono);letter-spacing:.14em;background:var(--ember);color:#150a05}
+.mission.s .mrank{background:var(--wisteria)}
+.mission.l .mrank{background:var(--pine)}
+.mission h3{font-size:28px;font-weight:800;padding-right:90px}
+.mission p{margin:0;color:#cdd3de}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font:500 12px var(--mono);padding:4px 10px;border:1px solid var(--line);color:var(--mist);background:var(--ink)}
+.feat{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px;color:#cdd3de}
+.feat li{display:flex;gap:10px}
+.feat li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;background:var(--ember);transform:rotate(45deg)}
+.links{display:flex;gap:10px 18px;flex-wrap:wrap;margin-top:auto}
+.links a{font:600 13px var(--mono);color:var(--moon);text-decoration:none;border-bottom:1.5px solid var(--ember);padding-bottom:2px}
+.links a:hover{color:var(--ember)}
+.status{font:600 12px var(--mono);color:var(--mist)}
+.status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pine);margin-right:8px;animation:pulse 2s infinite}
+.status.rd i{background:var(--wisteria)}
+@keyframes pulse{50%{opacity:.3}}
+
+/* BREATHING FORMS (skills) */
+.forms{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.form{padding:22px;border-top:3px solid var(--c,var(--ember));background:var(--ink2);min-width:0}
+.form .n{font:800 34px var(--display);color:var(--c,var(--ember));line-height:1}
+.form h3{font-size:18px;margin:10px 0 4px}
+.form .sub{font:500 12px var(--mono);color:var(--mist);margin-bottom:14px;display:block}
+.form .tags{gap:6px}
+.form .tag{color:var(--moon)}
+
+/* PATH (timeline) */
+.path{position:relative;display:grid;gap:0;padding-left:28px;border-left:2px solid var(--line);margin-left:8px}
+.step{position:relative;padding:0 0 32px 12px}
+.step::before{content:"";position:absolute;left:-37px;top:7px;width:14px;height:14px;background:var(--ink);border:2.5px solid var(--ember);transform:rotate(45deg)}
+.step .when{font:600 12px var(--mono);letter-spacing:.14em;color:var(--wisteria);text-transform:uppercase}
+.step h3{font-size:22px;margin:4px 0 4px}
+.step p{margin:0;color:#cdd3de;max-width:64ch}
+
+/* CONTACT */
+.contact{background:var(--ink2);border:1.5px solid var(--line);padding:clamp(24px,5vw,52px);display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;margin-top:72px;position:relative;overflow:hidden}
+.contact>*{min-width:0}
+.contact h2{font-size:clamp(28px,4.5vw,44px);font-weight:800}
+.contact p{color:#cdd3de;margin:14px 0 0;max-width:48ch}
+.mail{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.mail code{font:600 14px var(--mono);padding:10px 14px;background:var(--ink);border:1px solid var(--line);overflow-wrap:anywhere}
+.mail button{font:600 12px var(--mono);padding:10px 14px;background:transparent;color:var(--moon);border:1px solid var(--moon);cursor:pointer}
+.mail button:hover{background:var(--moon);color:var(--ink)}
+.socials{display:grid;gap:10px}
+.socials a{display:flex;justify-content:space-between;gap:12px;padding:14px 16px;border:1.5px solid var(--line);text-decoration:none;font:600 14px var(--mono);background:var(--ink);transition:border-color .2s,transform .2s}
+.socials a:hover{border-color:var(--ember);transform:translateX(4px)}
+.socials a span:last-child{color:var(--ember)}
+footer{padding:48px 0 40px;text-align:center;font:500 12px var(--mono);color:var(--mist);letter-spacing:.08em}
+
+.rv{opacity:1;transform:none}
+.js .rv{animation:rise .7s both;animation-timeline:view();animation-range:entry 0% entry 35%}
+@keyframes rise{from{opacity:.0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@supports not (animation-timeline:view()){.js .rv{animation:none}}
+
+@media(max-width:860px){
+  .hero,.about,.contact,.mission.big{grid-template-columns:1fr}
+  .card{justify-self:start;transform:none}
+  .forms{grid-template-columns:1fr 1fr}
+  .kanji{opacity:.6}
+}
+@media(max-width:600px){
+  .missions,.forms{grid-template-columns:1fr}
+  .facts div{grid-template-columns:1fr;gap:2px}
+  nav a.l{display:none}
+  .mission h3{padding-right:70px;font-size:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .slash path{stroke-dashoffset:0}
+  html{scroll-behavior:auto}
+}
+</style>
+
+<div class="wrap">
+<nav>
+  <a class="brand" href="#top"><b>S</b>anjivanee</a>
+  <a class="l" href="#about">About</a><a class="l" href="#missions">Missions</a><a class="l" href="#forms">Forms</a><a class="l" href="#path">Path</a><a class="l" href="#contact">Contact</a>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <div class="kanji" aria-hidden="true">技</div>
+  <div>
+    <div class="label">Final-year B.Tech · AI &amp; Data Science</div>
+    <h1 style="margin-top:16px">Sanjivanee<span>Todakar</span></h1>
+    <p class="role" id="role" aria-live="off">Full-stack developer</p>
+    <p class="lede">I build reliable full-stack products and AI-integrated tools. I start from the real problem, ship something maintainable, test my assumptions and improve it step by step.</p>
+    <div class="cta">
+      <a class="btn p" href="#missions">View missions →</a>
+      <a class="btn" href="#contact">Let’s connect</a>
+    </div>
+  </div>
+  <aside class="card" aria-label="Developer registration card">
+    <div class="top"><span>DEV REGISTRATION</span><span>2027</span></div>
+    <div class="seal" aria-hidden="true">S</div>
+    <h3>Sanjivanee Todakar</h3>
+    <dl>
+      <dt>Path</dt><dd>Full-stack · Applied AI</dd>
+      <dt>School</dt><dd>DKTE Society’s Textile &amp; Engineering Institute</dd>
+      <dt>Base</dt><dd>Python · Java · React</dd>
+      <dt>Status</dt><dd>Open to internships and entry-level roles</dd>
+    </dl>
+    <span class="rank">RANK · FINAL YEAR</span>
+  </aside>
+</header>
+
+<div class="slash" aria-hidden="true"><svg viewBox="0 0 1600 26" preserveAspectRatio="none"><path d="M0 22 L1600 4"/></svg></div>
+
+<section id="about">
+  <div class="head"><h2>About</h2><span class="jp">自己紹介</span></div>
+  <div class="about">
+    <div class="rv">
+      <p>I am a final-year B.Tech student specializing in Artificial Intelligence and Data Science, with hands-on experience building full-stack applications and AI-integrated products.</p>
+      <p>I am interested in software engineering roles where I can contribute to reliable systems, solve real user problems and keep growing through production-focused engineering.</p>
+      <p>Core interests: full-stack development, backend systems, applied AI and data-driven products. Right now I am strengthening Java, Python, system design, databases and generative AI integration.</p>
+    </div>
+    <dl class="facts rv" style="margin:0">
+      <div><dt>Approach</dt><dd>Understand the problem, build a maintainable solution, test assumptions, improve iteratively.</dd></div>
+      <div><dt>Education</dt><dd>B.Tech, Artificial Intelligence and Data Science. Graduating 2027.</dd></div>
+      <div><dt>Leading</dt><dd>Data Manager, Data Science Student Association</dd></div>
+      <div><dt>Learning</dt><dd>Java, Python, system design, databases, GenAI integration</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="missions">
+  <div class="head"><h2>Missions</h2><span class="jp">任務</span></div>
+  <div class="missions">
+    <article class="mission big rv">
+      <span class="mrank">S-RANK</span>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <h3>Knowledge Quest</h3>
+        <p>A full-stack, AI-assisted learning platform for placement preparation and technical practice.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">SQLite</span></div>
+        <div class="links">
+          <a href="https://knowledge-quest-frontend.onrender.com/" target="_blank" rel="noopener">Live app ↗</a>
+          <a href="https://knowledge-quest-backend.onrender.com/docs" target="_blank" rel="noopener">API docs ↗</a>
+          <a href="https://github.com/SANJIVANEE2903/Knowledge-Quest-React" target="_blank" rel="noopener">Repository ↗</a>
+        </div>
+      </div>
+      <ul class="feat">
+        <li>Dashboard, authentication and quiz workflows</li>
+        <li>AI question generation through Groq or LM Studio providers</li>
+        <li>Local demo fallback so it works without an API key</li>
+        <li>Progress experiences to track practice over time</li>
+      </ul>
+    </article>
+
+    <article class="mission s rv">
+      <span class="mrank">A-RANK</span>
+      <h3>DeepDetect</h3>
+      <p>An AI-powered forensic project that identifies potentially manipulated images, audio and video and presents explainable results.</p>
+      <ul class="feat"><li>Computer vision, deep learning and explainable AI</li></ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">Supabase</span></div>
+      <div class="status rd"><i></i>Research and development</div>
+    </article>
+
+    <article class="mission l rv">
+      <span class="mrank">B-RANK</span>
+      <h3>Generative AI Chatbot</h3>
+      <p>A conversational AI project built during my Generative AI internship, exploring retrieval-augmented generation and API-based integration.</p>
+      <ul class="feat"><li>RAG concepts, conversational flows and practical AI APIs</li></ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Firebase</span><span class="tag">REST APIs</span></div>
+      <div class="status"><i></i>Learning project</div>
+    </article>
+  </div>
+  <p style="margin-top:22px"><a class="btn" href="https://github.com/SANJIVANEE2903?tab=repositories" target="_blank" rel="noopener">All repositories ↗</a></p>
+</section>
+
+<section id="forms">
+  <div class="head"><h2>Breathing Forms</h2><span class="jp">呼吸</span></div>
+  <div class="forms">
+    <div class="form rv" style="--c:var(--ember)"><div class="n">壱</div><h3>Languages</h3><span class="sub">First form</span>
+      <div class="tags"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span></div></div>
+    <div class="form rv" style="--c:var(--wisteria)"><div class="n">弐</div><h3>Frontend</h3><span class="sub">Second form</span>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Vite</span></div></div>
+    <div class="form rv" style="--c:var(--pine)"><div class="n">参</div><h3>Backend</h3><span class="sub">Third form</span>
+      <div class="tags"><span class="tag">FastAPI</span><span class="tag">Node.js</span></div></div>
+    <div class="form rv" style="--c:var(--wisteria)"><div class="n">肆</div><h3>Databases</h3><span class="sub">Fourth form</span>
+      <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Firebase</span><span class="tag">Supabase</span></div></div>
+    <div class="form rv" style="--c:var(--ember)"><div class="n">伍</div><h3>AI &amp; Tools</h3><span class="sub">Fifth form</span>
+      <div class="tags"><span class="tag">TensorFlow</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">VS Code</span></div></div>
+    <div class="form rv" style="--c:var(--pine)"><div class="n">陸</div><h3>Training now</h3><span class="sub">Sixth form</span>
+      <div class="tags"><span class="tag">System design</span><span class="tag">GenAI integration</span><span class="tag">Java depth</span></div></div>
+  </div>
+</section>
+
+<section id="path">
+  <div class="head"><h2>The Path</h2><span class="jp">道</span></div>
+  <div class="path">
+    <div class="step rv"><div class="when">2023 – 2027</div><h3>B.Tech, AI and Data Science</h3><p>DKTE Society’s Textile and Engineering Institute. Final year, graduating 2027.</p></div>
+    <div class="step rv"><div class="when">Internship</div><h3>Generative AI Intern, Sunbeam Infotech</h3><p>Built a conversational chatbot exploring retrieval-augmented generation and API-based integration.</p></div>
+    <div class="step rv"><div class="when">Leadership</div><h3>Data Manager, Data Science Student Association</h3><p>Looking after the data side of the student association.</p></div>
+    <div class="step rv"><div class="when">Training</div><h3>Professional development</h3><p>Wadhwani JobReady, Microsoft Learn and AI/ML learning programs.</p></div>
+  </div>
+</section>
+
+<section class="contact rv" id="contact" style="padding:clamp(24px,5vw,52px)">
+  <div>
+    <div class="label">Open to opportunities</div>
+    <h2 style="margin-top:14px">Let’s build something useful.</h2>
+    <p>I am open to software engineering, AI/ML and full-stack internships or entry-level roles, especially on teams that value thoughtful engineering and continuous learning.</p>
+    <div class="mail"><code id="em">sanjivanee244@gmail.com</code><button type="button" id="cp">Copy</button></div>
+  </div>
+  <div class="socials">
+    <a href="https://www.linkedin.com/in/sanjivanee-todakar-362823293/" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a>
+    <a href="https://github.com/SANJIVANEE2903" target="_blank" rel="noopener"><span>GitHub</span><span>↗</span></a>
+    <a href="https://github.com/SANJIVANEE2903?tab=repositories" target="_blank" rel="noopener"><span>Repositories</span><span>↗</span></a>
+  </div>
+</section>
+
+<footer>© 2026 Sanjivanee Todakar · keep building, keep growing</footer>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+// rotating roles
+(function(){
+  var roles=['Full-stack developer','Applied AI builder','Backend systems learner','Data-driven product thinker'];
+  var el=document.getElementById('role'),i=0,j=0,del=false;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches){return}
+  function tick(){
+    var r=roles[i];
+    el.textContent=r.slice(0,j);
+    if(!del&&j<r.length){j++;setTimeout(tick,70)}
+    else if(!del){del=true;setTimeout(tick,1400)}
+    else if(j>0){j--;setTimeout(tick,35)}
+    else{del=false;i=(i+1)%roles.length;setTimeout(tick,300)}
+  }
+  tick();
+})();
+// slash dividers
+(function(){
+  var s=document.querySelectorAll('.slash');
+  if(!('IntersectionObserver' in window)){s.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})});
+  s.forEach(function(e){io.observe(e)});
+})();
+// copy email
+document.getElementById('cp').addEventListener('click',function(){
+  var b=this,t=document.getElementById('em').textContent;
+  function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)}
+  function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('em'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected'}
+  try{navigator.clipboard.writeText(t).then(done,sel)}catch(e){sel()}
+});
+// falling petals
+(function(){
+  var c=document.getElementById('petals');
+  if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var x=c.getContext('2d'),W,H,P=[],dpr=Math.min(devicePixelRatio||1,2);
+  function size(){var r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  function mk(top){return{x:Math.random()*W,y:top?-20:Math.random()*H,s:4+Math.random()*7,v:.35+Math.random()*.8,d:(Math.random()-.5)*.6,r:Math.random()*6.28,w:(Math.random()-.5)*.03,
+    col:['#ff6b3d','#b9a0ff','#f1eee4','#2fbf8f'][Math.random()*4|0],a:.25+Math.random()*.45}}
+  size();for(var i=0;i<46;i++)P.push(mk(false));
+  addEventListener('resize',size);
+  var vis=true;new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(c);
+  function f(){
+    if(vis){x.clearRect(0,0,W,H);
+      P.forEach(function(p,i){
+        p.y+=p.v;p.x+=p.d+Math.sin(p.y/40)*.4;p.r+=p.w;
+        if(p.y>H+20||p.x<-30||p.x>W+30)P[i]=mk(true);
+        x.save();x.translate(p.x,p.y);x.rotate(p.r);x.globalAlpha=p.a;x.fillStyle=p.col;
+        x.beginPath();x.moveTo(0,-p.s);x.quadraticCurveTo(p.s*.9,-p.s*.2,0,p.s);x.quadraticCurveTo(-p.s*.9,-p.s*.2,0,-p.s);x.fill();x.restore();
+      })}
+    requestAnimationFrame(f)}
+  f();
+})();
+</script>
